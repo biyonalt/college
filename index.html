@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>College Website</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="header">
+        <h1>Mohanlal and Mammooty College Of Acting</h1>
+        <p>Welcome to Our College Website</p>
+    </div>
+
+    <div class="menu">
+        <a href="#about">About</a>
+        <a href="#courses">Courses</a>
+        <a href="#departments">Departments</a>
+        <a href="#contact">Contact</a>
+    </div>
+
+    <div class="main">
+
+        <!-- ABOUT -->
+
+        <h2 id="about">About College</h2>
+
+        <img src="j.jpg"
+             alt="About College"
+             width="300">
+        <img src="m.jpg"
+             alt="About College"
+             width="300">
+
+        <p>
+            Mohanlal and Mammooty College provides quality education
+            and modern facilities for students.
+        </p>
+
+        <button onclick="showMessage()">
+            Welcome Message
+        </button>
+
+        <button onclick="changeHeading()">
+            Change Heading Color
+        </button>
+
+        <hr>
+
+        <!-- COURSES -->
+
+        <h2 id="courses">Courses Offered</h2>
+
+        <ul>
+            <li>B.Acting</li>
+            <li>B.Stage Acting</li>
+            <li>B.Classical Acting</li>
+            <li>Masters Acting</li>
+        </ul>
+
+        <button onclick="showCourses()">
+            Show Courses
+        </button>
+
+        <hr>
+
+        <!-- DEPARTMENTS -->
+
+        <h2 id="departments">Departments</h2>
+
+        <ol>
+            <li>Method Acting</li>
+            <li>Classical Acting</li>
+            <li>Stage Acting</li>
+            <li>Screen Acting</li>
+        </ol>
+
+        <hr>
+
+        <!-- IMAGE -->
+
+        <h2>College Image</h2>
+
+        <img src="clg.jpg"
+             alt="College Image"
+             width="300">
+
+        <br><br>
+
+        <button onclick="changeImage()">
+            Change Image Border
+        </button>
+
+        <hr>
+
+        <!-- FACILITIES -->
+
+        <h2>Facilities</h2>
+
+        <p><b>Library</b></p>
+        <p><i>Acting Lab</i></p>
+        <p><strong>Sports Ground</strong></p>
+        <p><em>Hostel Facility</em></p>
+
+        <hr>
+
+        <!-- DATE -->
+
+        <h2>Current Date and Time</h2>
+
+        <button onclick="showDate()">
+            Show Date
+        </button>
+
+        <p id="date"></p>
+
+        <hr>
+
+        <!-- STUDENT NAME -->
+
+        <h2>Student Greeting</h2>
+
+        <button onclick="studentName()">
+            Enter Name
+        </button>
+
+        <p id="student"></p>
+
+        <hr>
+
+        <!-- CONFIRM -->
+
+        <h2>Admission Confirmation</h2>
+
+        <button onclick="confirmAdmission()">
+            Confirm Admission
+        </button>
+
+        <p id="confirm"></p>
+
+        <hr>
+
+        <!-- PARSEINT -->
+
+        <h2>Total Students</h2>
+
+        <button onclick="totalStudents()">
+            Show Student Count
+        </button>
+
+        <p id="total"></p>
+
+        <hr>
+
+        <!-- DELAY -->
+
+        <h2>Admission Alert</h2>
+
+        <button onclick="delayedMessage()">
+            Show Message After 5 Seconds
+        </button>
+
+        <p id="delay"></p>
+
+        <hr>
+
+        <!-- FORM -->
+
+        <h2 id="contact">Student Form</h2>
+
+        <form>
+
+            <label>Student Name:</label><br>
+            <input type="text"><br><br>
+
+            <label>Email:</label><br>
+            <input type="email"><br><br>
+
+            <label>Password:</label><br>
+            <input type="password"><br><br>
+
+            <label>Select Department:</label><br>
+
+            <select>
+                <option>Method Acting</option>
+                <option>Classical Acting</option>
+                <option>Stage Acting</option>
+            </select>
+
+            <br><br>
+
+            <label>Gender:</label><br>
+
+            <input type="radio" name="gender"> Male
+            <input type="radio" name="gender"> Female
+
+            <br><br>
+
+            <label>Facilities Needed:</label><br>
+
+            <input type="checkbox"> Hostel
+            <input type="checkbox"> Bus
+            <input type="checkbox"> Library
+
+            <br><br>
+
+            <button type="button" onclick="submitForm()">
+                Submit
+            </button>
+
+        </form>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
